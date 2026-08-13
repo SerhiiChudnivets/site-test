@@ -1,0 +1,144 @@
+{
+  "name": "Site Test",
+  "site_name": "titile",
+  "html_head": "",
+  "url": "site.test",
+  "template": "tupchiy",
+  "language_code": "pl",
+  "allow_indexing": false,
+  "redirect_404s_to_homepage": false,
+  "use_www_version": false,
+  "breadcrumbs": true,
+  "content": "<h2>Welcome to the Ultimate Online Casino Experience</h2>\n\n<p>At our premier online casino, we bring the thrill of Las Vegas directly to your screen. With a wide array of games, generous bonuses, and a user-friendly interface, your journey to winning big starts here!</p>\n\n<h3>Why Choose Us?</h3>\n<ul>\n    <li><strong>Diverse Game Selection:</strong> Enjoy thousands of games, including classic slots, table games, and live dealer experiences.</li>\n    <li><strong>Generous Bonuses:</strong> Take advantage of our welcome bonuses, free spins, and loyalty rewards designed to maximize your gameplay.</li>\n    <li><strong>Secure and Fair Gaming:</strong> Our platform is fully licensed and regulated, ensuring a safe and fair gaming environment.</li>\n    <li><strong>24/7 Customer Support:</strong> Our dedicated support team is available around the clock to assist you with any inquiries.</li>\n</ul>\n\n<h3>Exciting Game Categories</h3>\n<p>Explore our extensive game categories that cater to every type of player:</p>\n<ol>\n    <li><strong>Slots:</strong> Spin the reels on hundreds of exciting slot games, featuring stunning graphics and captivating themes.</li>\n    <li><strong>Table Games:</strong> Test your skills with classic games like Blackjack, Roulette, and Poker.</li>\n    <li><strong>Live Casino:</strong> Experience the thrill of a real casino with our live dealer games, streamed in real-time.</li>\n</ol>\n\n<h3>How to Get Started</h3>\n<p>Getting started with our online casino is easy! Follow these simple steps:</p>\n<ol>\n    <li><strong>Create an Account:</strong> Sign up in just a few minutes and verify your account.</li>\n    <li><strong>Make a Deposit:</strong> Choose from multiple secure payment methods to fund your account.</li>\n    <li><strong>Claim Your Welcome Bonus:</strong> Don’t forget to activate your bonus for extra playtime!</li>\n    <li><strong>Start Playing:</strong> Browse our game library and dive into the action!</li>\n</ol>\n\n<h3>Join Our Thriving Community</h3>\n<p>When you join our online casino, you become part of a vibrant community of players. Engage with fellow gamers, participate in exciting tournaments, and share your experiences.</p>\n\n<h3>Stay Informed with Our Blog</h3>\n<p>Visit our <a href=\"/blog\">blog</a> for the latest tips, strategies, and updates on the newest games and promotions. Stay ahead of the game and enhance your chances of winning!</p>\n\n<h3>Ready to Play?</h3>\n<p>The excitement awaits! Sign up today and take your shot at incredible prizes and unforgettable experiences at our online casino.</p>\n\n<blockquote>\n    <p>\"The best online casino experience I've ever had! The variety of games is impressive, and the bonuses are unbeatable!\" - Happy Player</p>\n</blockquote>\n\n<p><strong>Don’t wait any longer!</strong> Join us now and let the games begin!</p>",
+  "pages": [],
+  "faq_schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "quest 1",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "answ 1"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "quest 2",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "answ 2"
+        }
+      }
+    ]
+  },
+  "seo_description": "descr",
+  "redirect_site": null,
+  "hero_title": "head111",
+  "hero_subtitle": "Information Banner",
+  "hero_badge": "Badge",
+  "cta_text": "Get Get",
+  "tagline": "Subtitle Banner",
+  "features_list": null,
+  "footer_text": "footer text text text",
+  "popup_text": "popup test test",
+  "faq_title": "FAQ FAAQ",
+  "login_text": "Log",
+  "register_text": "Reg",
+  "slots_title": "SLOTSSSS",
+  "bonus_title": "Bonuses",
+  "get_bonus_btn_text": "get bonus",
+  "redirect_link": "/play",
+  "home_name": "Home",
+  "subdomains": null,
+  "accent_color": "#d4af37",
+  "main_background": "#c4c4c4",
+  "secondary_background": "#1c1c1c",
+  "button_background": "#686f01",
+  "button_text_color": "#ffffff",
+  "text_color": null,
+  "color_highlight_text": "#623c3c",
+  "color_main_btn_text": "#f2f2f2",
+  "cta_background": "#b80f0f",
+  "logo": {
+    "url": "/uploads/7b1333ad1573a0f8ad14c647e5ae72e6.jpg"
+  },
+  "popup_logo": {
+    "url": "/uploads/7b1333ad1573a0f8ad14c647e5ae72e6.jpg"
+  },
+  "main_background_img": {
+    "url": "/uploads/0a08ebbf4ce34afdc60f8c08a5572d2a.jpg"
+  },
+  "header_menu": [
+    {
+      "link": "/play",
+      "label": "Slots",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play",
+      "label": "Game",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_menu": [
+    {
+      "link": "/play",
+      "label": "Menu 1",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play",
+      "label": "Menu 2 ",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_images": [
+    {
+      "link": "/play",
+      "image": "/uploads/7b1333ad1573a0f8ad14c647e5ae72e6.jpg"
+    }
+  ],
+  "Slots": [
+    {
+      "link": "/play",
+      "logo": "/uploads/7b1333ad1573a0f8ad14c647e5ae72e6.jpg",
+      "name": "slots 1",
+      "Name": "slots 1"
+    },
+    {
+      "link": "/play",
+      "logo": "/uploads/7b1333ad1573a0f8ad14c647e5ae72e6.jpg",
+      "name": "slots 2",
+      "Name": "slots 2"
+    }
+  ],
+  "Bonuses": [
+    {
+      "link": "/play",
+      "logo": "/uploads/7b1333ad1573a0f8ad14c647e5ae72e6.jpg",
+      "name": "bonus 1",
+      "Name": "bonus 1"
+    }
+  ],
+  "Reviews": null,
+  "FAQ": [
+    {
+      "answer": "answ 1",
+      "question": "quest 1"
+    },
+    {
+      "answer": "answ 2",
+      "question": "quest 2"
+    }
+  ],
+  "_generated_at": "2026-08-13T10:34:38.627Z",
+  "_version": "1.0.0",
+  "_last_deploy": "2026-08-13T10:34:41.109Z",
+  "_deploy_trigger": "puuwz"
+}
